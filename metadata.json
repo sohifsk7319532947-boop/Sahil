@@ -1,0 +1,6 @@
+{
+  "name": "365 Money Saver",
+  "description": "A mobile-first 365 Days Money Saving Challenge app to track daily savings from ₹1 to ₹365 and reach your ₹66,795 goal offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
